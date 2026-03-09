@@ -1,10 +1,19 @@
 def add(a, b):
     return a + b
 
+def subtract(a, b):
+    return a - b
+
 print("Simple calculator")
+print("1 - Add")
+print("2 - Subtract")
+
+choice = input("Choose operation: ")
+
 a = int(input("Enter first number: "))
 b = int(input("Enter second number: "))
 
-result = add(a, b)
-
-print("Result:", result)
+if choice == "1":
+    print("Result:", add(a, b))
+elif choice == "2":
+    print("Result:", subtract(a, b))
