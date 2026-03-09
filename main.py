@@ -4,7 +4,7 @@ def add(a, b):
 def subtract(a, b):
     return a - b
 
-print("Simple calculator")
+print("Welcome to Simple Calculator")
 print("1 - Add")
 print("2 - Subtract")
 
